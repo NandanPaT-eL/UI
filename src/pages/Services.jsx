@@ -5,7 +5,7 @@ const Services = () => {
   const allServices = [
     {
       id: 1,
-      image: "/src/assets/1.jpg",
+      image: "/images/1.jpg",
       title: "Robotic Surgery",
       category: "Surgical Excellence",
       description: "Advanced robotic-assisted surgical procedures with enhanced precision, minimal invasion, and faster recovery. Our da Vinci surgical system allows surgeons to perform complex operations through tiny incisions.",
@@ -24,7 +24,7 @@ const Services = () => {
     },
     {
       id: 2,
-      image: "/src/assets/2.jpg",
+      image: "/images/2.jpg",
       title: "AI Diagnostics",
       category: "Advanced Technology",
       description: "Artificial intelligence-powered diagnostic systems for early detection and accurate analysis of medical conditions. Our AI algorithms analyze medical images, patient data, and genetic information.",
@@ -43,7 +43,7 @@ const Services = () => {
     },
     {
       id: 3,
-      image: "/src/assets/3.jpg",
+      image: "/images/3.jpg",
       title: "Telemedicine",
       category: "Remote Care",
       description: "Comprehensive virtual healthcare services including remote consultations, digital prescriptions, and continuous health monitoring from the comfort of your home.",
@@ -62,7 +62,7 @@ const Services = () => {
     },
     {
       id: 4,
-      image: "/src/assets/1.jpg",
+      image: "/images/1.jpg",
       title: "Robotic Rehabilitation",
       category: "Physical Therapy",
       description: "Advanced robotic systems for physical therapy and rehabilitation, helping patients recover mobility and function after injuries or surgeries.",
@@ -81,7 +81,7 @@ const Services = () => {
     },
     {
       id: 5,
-      image: "/src/assets/2.jpg",
+      image: "/images/2.jpg",
       title: "Precision Medicine",
       category: "Personalized Care",
       description: "Personalized treatment plans based on genetic, environmental, and lifestyle factors using advanced genomic analysis and AI algorithms.",
@@ -100,7 +100,7 @@ const Services = () => {
     },
     {
       id: 6,
-      image: "/src/assets/3.jpg",
+      image: "/images/3.jpg",
       title: "Digital Health Monitoring",
       category: "Continuous Care",
       description: "Continuous health monitoring using wearable devices and IoT sensors with real-time data analysis and alert systems.",

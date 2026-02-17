@@ -9,7 +9,7 @@ const Team = () => {
       specialization: "Cardiac & Thoracic Surgery",
       experience: "15+ years",
       education: "MD, Johns Hopkins University",
-      image: "/src/assets/1.jpg",
+      image: "/images/1.jpg",
       bio: "Pioneer in robotic cardiac surgery with over 2,000 successful procedures. Board certified in cardiothoracic surgery.",
       achievements: [
         "Performed 500+ robotic heart surgeries",
@@ -24,7 +24,7 @@ const Team = () => {
       specialization: "Robotic Neurosurgery",
       experience: "12+ years",
       education: "MD, PhD, Stanford University",
-      image: "/src/assets/2.jpg",
+      image: "/images/2.jpg",
       bio: "Expert in minimally invasive brain and spine surgeries using advanced robotic guidance systems.",
       achievements: [
         "Developed 3 robotic surgery techniques",
@@ -39,7 +39,7 @@ const Team = () => {
       specialization: "Joint Replacement & Sports Medicine",
       experience: "18+ years",
       education: "MD, Harvard Medical School",
-      image: "/src/assets/3.jpg",
+      image: "/images/3.jpg",
       bio: "Specializes in robotic-assisted joint replacements with focus on precision and rapid recovery.",
       achievements: [
         "Over 3,000 joint replacements",
@@ -54,7 +54,7 @@ const Team = () => {
       specialization: "Medical AI & Radiology",
       experience: "10+ years",
       education: "MD, MIT Computational Medicine",
-      image: "/src/assets/1.jpg",
+      image: "/images/1.jpg",
       bio: "Leads AI diagnostic systems development and implementation for early disease detection.",
       achievements: [
         "AI algorithm patent holder",
@@ -69,7 +69,7 @@ const Team = () => {
       specialization: "Physical Medicine & Rehabilitation",
       experience: "14+ years",
       education: "MD, Mayo Clinic",
-      image: "/src/assets/2.jpg",
+      image: "/images/2.jpg",
       bio: "Develops and implements robotic rehabilitation protocols for neurological and orthopedic patients.",
       achievements: [
         "Robotic rehab protocol developer",
@@ -84,7 +84,7 @@ const Team = () => {
       specialization: "Genomics & Personalized Treatment",
       experience: "11+ years",
       education: "MD, PhD, Cambridge University",
-      image: "/src/assets/3.jpg",
+      image: "/images/3.jpg",
       bio: "Expert in genetic analysis and personalized treatment plans based on individual patient profiles.",
       achievements: [
         "Genomic medicine pioneer",
@@ -102,7 +102,7 @@ const Team = () => {
       specialization: "Surgical Robotics Maintenance",
       experience: "8+ years",
       education: "BS Biomedical Engineering, Georgia Tech",
-      image: "/src/assets/1.jpg",
+      image: "/images/1.jpg",
       bio: "Ensures optimal performance and calibration of all robotic surgical systems."
     },
     {
@@ -112,7 +112,7 @@ const Team = () => {
       specialization: "Machine Learning Applications",
       experience: "6+ years",
       education: "MS Computer Science, Carnegie Mellon",
-      image: "/src/assets/2.jpg",
+      image: "/images/2.jpg",
       bio: "Develops and maintains AI diagnostic systems for clinical applications."
     },
     {
@@ -122,7 +122,7 @@ const Team = () => {
       specialization: "Care Pathway Management",
       experience: "10+ years",
       education: "MS Healthcare Administration, UCLA",
-      image: "/src/assets/3.jpg",
+      image: "/images/3.jpg",
       bio: "Coordinates patient care journeys and ensures seamless experience throughout treatment."
     }
   ];

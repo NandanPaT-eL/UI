@@ -1,12 +1,17 @@
 import { Link } from 'react-router-dom';
 import ServiceCard from '../components/ServiceCard';
 
+// Import images
+const RobotSurgeryImg = '/images/1.jpg';
+const AIDiagnosticsImg = '/images/2.jpg';
+const TelemedicineImg = '/images/3.jpg';
+
 const Home = () => {
   // Services data for preview
   const services = [
     {
       id: 1,
-      image: "/src/assets/1.jpg",
+      image: RobotSurgeryImg,
       title: "Robotic Surgery",
       category: "Surgical Excellence",
       description: "Minimally invasive procedures with robotic precision for faster recovery and minimal scarring.",
@@ -23,7 +28,7 @@ const Home = () => {
     },
     {
       id: 2,
-      image: "/src/assets/2.jpg",
+      image: AIDiagnosticsImg,
       title: "AI Diagnostics",
       category: "Advanced Technology",
       description: "Advanced artificial intelligence systems for accurate and early disease detection and diagnosis.",
@@ -40,7 +45,7 @@ const Home = () => {
     },
     {
       id: 3,
-      image: "/src/assets/3.jpg",
+      image: TelemedicineImg,
       title: "Telemedicine",
       category: "Remote Care",
       description: "Virtual consultations and remote monitoring for convenient access to healthcare professionals.",
@@ -135,7 +140,7 @@ const Home = () => {
             <div className="relative">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl transform rotate-2 hover:rotate-0 transition-transform duration-700">
                 <img 
-                  src="/src/assets/1.jpg" 
+                  src={RobotSurgeryImg} 
                   alt="Robotic Surgery" 
                   className="w-full h-96 md:h-[500px] object-cover"
                 />

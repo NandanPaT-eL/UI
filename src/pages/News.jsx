@@ -19,7 +19,7 @@ const News = () => {
       category: "robotics",
       date: "2024-03-15",
       readTime: "5 min read",
-      image: "/src/assets/1.jpg",
+      image: "/images/1.jpg",
       excerpt: "MedTechCare surgeons successfully perform world's first fully robotic triple bypass surgery with 60% faster recovery time.",
       featured: true,
       tags: ["Cardiac Surgery", "Innovation", "Robotics"]
@@ -30,7 +30,7 @@ const News = () => {
       category: "ai",
       date: "2024-03-10",
       readTime: "4 min read",
-      image: "/src/assets/2.jpg",
+      image: "/images/2.jpg",
       excerpt: "Our new AI diagnostic platform identifies early-stage cancer with unprecedented accuracy, revolutionizing preventive care.",
       featured: true,
       tags: ["AI Diagnostics", "Cancer", "Prevention"]
@@ -41,7 +41,7 @@ const News = () => {
       category: "telemedicine",
       date: "2024-03-05",
       readTime: "3 min read",
-      image: "/src/assets/3.jpg",
+      image: "/images/3.jpg",
       excerpt: "Virtual healthcare adoption reaches new heights with improved patient satisfaction and accessibility metrics.",
       featured: false,
       tags: ["Telehealth", "Digital Health", "Accessibility"]
@@ -52,7 +52,7 @@ const News = () => {
       category: "robotics",
       date: "2024-02-28",
       readTime: "6 min read",
-      image: "/src/assets/1.jpg",
+      image: "/images/1.jpg",
       excerpt: "Innovative robotic therapy system shows 45% improvement in motor function recovery for stroke patients.",
       featured: false,
       tags: ["Rehabilitation", "Neurology", "Robotics"]
@@ -63,7 +63,7 @@ const News = () => {
       category: "research",
       date: "2024-02-20",
       readTime: "5 min read",
-      image: "/src/assets/2.jpg",
+      image: "/images/2.jpg",
       excerpt: "Personalized treatment plans based on genetic profiling show significantly improved outcomes across specialties.",
       featured: false,
       tags: ["Genomics", "Personalized Medicine", "Research"]
@@ -74,7 +74,7 @@ const News = () => {
       category: "technology",
       date: "2024-02-15",
       readTime: "4 min read",
-      image: "/src/assets/3.jpg",
+      image: "/images/3.jpg",
       excerpt: "Connected health devices provide continuous monitoring and early warning for chronic conditions.",
       featured: false,
       tags: ["IoT", "Monitoring", "Chronic Care"]
@@ -85,7 +85,7 @@ const News = () => {
       category: "robotics",
       date: "2024-02-10",
       readTime: "5 min read",
-      image: "/src/assets/1.jpg",
+      image: "/images/1.jpg",
       excerpt: "Advanced robotic guidance systems transform complex spinal procedures with enhanced precision.",
       featured: false,
       tags: ["Neurosurgery", "Robotics", "Spine"]
@@ -96,7 +96,7 @@ const News = () => {
       category: "ai",
       date: "2024-02-05",
       readTime: "4 min read",
-      image: "/src/assets/2.jpg",
+      image: "/images/2.jpg",
       excerpt: "Machine learning algorithms now accurately predict treatment outcomes and recovery trajectories.",
       featured: false,
       tags: ["Predictive Analytics", "AI", "Outcomes"]
